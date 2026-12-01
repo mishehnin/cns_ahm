@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="renderer" content="webkit">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>12.1_初稿</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+<!-- ========== 页头 ========== -->
+<header class="banner" id="top">
+  <img src="img/KV.jpg">
+</header>
+
+<!-- ========== 导航 ========== -->
+<nav class="nav" aria-label="栏目导航">
+  <div class="wrap">
+    <a href="#info">基本信息</a>
+    <a href="#yaowen">活动要闻</a>
+    <a href="#fabu">权威发布</a>
+    <a href="#guandian">嘉宾观点</a>
+    <a href="#yingxiang">影像纪实</a>
+    <a href="#chengguo">合作成果</a>
+    <a href="#meiti">媒体聚焦</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- ========== 活动信息 ========== -->
+  <section class="section tint" id="info">
+    <div class="wrap">
+      <img src="img/1.png" data-reveal alt="基本信息" style="width: 100%; max-width: 500px; display: block; margin: 0 auto; margin-top: -10px; margin-bottom: 30px;">
+      <div class="tabs" role="tablist" data-reveal>
+        <button type="button" role="tab" data-tab="jianjie" class="active" aria-selected="true">活动简介</button>
+        <button type="button" role="tab" data-tab="jiagou" aria-selected="false">组织架构</button>
+        <button type="button" role="tab" data-tab="richeng" aria-selected="false">日程安排</button>
+        <button type="button" role="tab" data-tab="beijing" aria-selected="false">背景资料</button>
+      </div>
+
+      <div data-reveal>
+      <!-- 活动简介 -->
+      <div class="panel active" id="jianjie" role="tabpanel">
+        <div class="intro">
+          <div>
+            <p>活动简介活动简介活动简介</p>
+            <p>活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介</p>
+            <p>活动简介活动简介活动简介活动简介</p>
+          </div>
+          <img src="img/0-1.png" alt="活动举办地照片" style="border-radius: 0 0 20px 0;">
+        </div>
+      </div>
+
+      <!-- 组织架构 -->
+      <div class="panel" id="jiagou" role="tabpanel">
+        <div class="org">
+          <dl><dt>指导单位</dt><dd>单位名称</dd></dl>
+          <dl><dt>主办单位</dt><dd>单位名称</dd><dd>单位名称</dd></dl>
+          <dl><dt>承办单位</dt><dd>单位名称</dd></dl>
+          <dl><dt>协办单位</dt><dd>单位名称</dd><dd>单位名称</dd></dl>
+          <dl><dt>媒体支持</dt><dd>中国新闻社安徽分社</dd></dl>
+        </div>
+      </div>
+
+      <!-- 日程安排 -->
+      <div class="panel" id="richeng" role="tabpanel">
+        <div class="schedule">
+          <div class="day">
+            <h3>第一天</h3>
+            <ol>
+              <li><time>09:00—10:00</time><b>开幕式</b><span>主会场</span></li>
+              <li><time>10:10—12:00</time><b>主论坛</b><span>主会场</span></li>
+              <li><time>14:30—17:30</time><b>平行论坛</b><span>分会场</span></li>
+            </ol>
+          </div>
+          <div class="day">
+            <h3>第二天</h3>
+            <ol>
+              <li><time>09:00—11:00</time><b>对接洽谈与签约</b><span>××厅</span></li>
+              <li><time>11:00—11:40</time><b>成果发布</b><span>主会场</span></li>
+              <li><time>14:00—17:00</time><b>实地考察</b><span>××市</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <!-- 背景资料 -->
+      <div class="panel" id="beijing" role="tabpanel">
+        <div class="intro">
+          <img src="img/0-1.png" alt="活动举办地照片" style="border-radius: 0 0 20px 0;">
+          <div>
+            <p>活动简介活动简介活动简介</p>
+            <p>活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介活动简介</p>
+            <p>活动简介活动简介活动简介活动简介</p>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 活动要闻：左侧轮播，右侧列表 ========== -->
+  <section class="section" id="yaowen">
+    <div class="wrap">
+      <img src="img/2.png" data-reveal alt="活动要闻" style="width: 100%; max-width: 500px; display: block; margin: 0 auto; margin-top: -30px; margin-bottom: 30px;">
+      <div class="news">
+
+        <!-- 焦点图轮播：增减一个 slide 即可，切换按钮会自动生成 -->
+        <div class="slider" data-reveal>
+          <a class="slide active" href="#">
+            <img src="img/KV.jpg" alt="焦点图1">
+            <p>标题一标题一标题一标题一标题一标题一</p>
+          </a>
+          <a class="slide" href="#">
+            <img src="img/0-1.png" alt="焦点图2">
+            <p>标题二标题二标题二标题二标题二标题二</p>
+          </a>
+          <a class="slide" href="#">
+            <img src="img/0-1.png" alt="焦点图3">
+            <p>标题三标题三标题三标题三标题三标题三</p>
+          </a>
+          <button type="button" class="arrow prev" aria-label="上一张"></button>
+          <button type="button" class="arrow next" aria-label="下一张"></button>
+          <div class="dots"></div>
+        </div>
+
+        <div>
+          <ul class="news-list">
+            <li data-reveal><a href="#">标题一标题一标题一标题一标题</a>
+            <li data-reveal><a href="#">标题一标题一标题一标题一标题一标题一</a>
+            <li data-reveal><a href="#">标题一标题一标题一标题一</a>
+            <li data-reveal><a href="#">标题一标题一标题一</a>
+            <li data-reveal><a href="#">标题一标题一标题一标题一</a>
+            <li data-reveal><a href="#">标题一标题一标题一标题一标题</a>
+            <li data-reveal><a href="#">标题一标题一标题一标题一标题一标题一</a>
+            <li data-reveal><a href="#">标题一标题一标题一标题一</a>
+            <li data-reveal><a href="#">标题一标题一标题一</a>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 权威发布 ========== -->
+  <section class="section tint" id="fabu">
+    <div class="wrap">
+      <img src="img/3.png" data-reveal alt="权威发布" style="width: 100%; max-width: 500px; display: block; margin: 0 auto; margin-top: -30px; margin-bottom: 30px;">
+      <div class="release">
+        <a class="release-card" href="#" data-reveal>
+          <div class="cover"><img src="img/0-1.png" alt="配图"></div>
+          <div class="body">
+            <h3>××大会新闻发布会实录</h3>
+            <p class="summary">摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容</p>
+            <time class="meta">××××年××月××日</time>
+          </div>
+        </a>
+        <a class="release-card" href="#" data-reveal>
+          <div class="cover"><img src="img/0-1.png" alt="配图"></div>
+          <div class="body">
+            <h3>关于举办××大会的公告</h3>
+            <p class="summary">摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容</p>
+            <time class="meta">××××年××月××日</time>
+          </div>
+        </a>
+        <a class="release-card" href="#" data-reveal>
+          <div class="cover"><img src="img/0-1.png" alt="配图"></div>
+          <div class="body">
+            <h3>××大会议程正式发布</h3>
+            <p class="summary">摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容</p>
+            <time class="meta">××××年××月××日</time>
+          </div>
+        </a>
+        <a class="release-card" href="#" data-reveal>
+          <div class="cover"><img src="img/0-1.png" alt="配图"></div>
+          <div class="body">
+            <h3>《××行动计划》全文</h3>
+            <p class="summary">摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容</p>
+            <time class="meta">××××年××月××日</time>
+          </div>
+        </a>
+        <a class="release-card" href="#" data-reveal>
+          <div class="cover"><img src="img/0-1.png" alt="配图"></div>
+          <div class="body">
+            <h3>《××行动计划》全文</h3>
+            <p class="summary">摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容</p>
+            <time class="meta">××××年××月××日</time>
+          </div>
+        </a>
+        <a class="release-card" href="#" data-reveal>
+          <div class="cover"><img src="img/0-1.png" alt="配图"></div>
+          <div class="body">
+            <h3>《××行动计划》全文</h3>
+            <p class="summary">摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容</p>
+            <time class="meta">××××年××月××日</time>
+          </div>
+        </a>
+        <a class="release-card" href="#" data-reveal>
+          <div class="cover"><img src="img/0-1.png" alt="配图"></div>
+          <div class="body">
+            <h3>《××行动计划》全文</h3>
+            <p class="summary">摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容</p>
+            <time class="meta">××××年××月××日</time>
+          </div>
+        </a>
+        <a class="release-card" href="#" data-reveal>
+          <div class="cover"><img src="img/0-1.png" alt="配图"></div>
+          <div class="body">
+            <h3>《××行动计划》全文</h3>
+            <p class="summary">摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容</p>
+            <time class="meta">××××年××月××日</time>
+          </div>
+        </a>
+        <a class="release-card" href="#" data-reveal>
+          <div class="cover"><img src="img/0-1.png" alt="配图"></div>
+          <div class="body">
+            <h3>《××行动计划》全文</h3>
+            <p class="summary">摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容</p>
+            <time class="meta">××××年××月××日</time>
+          </div>
+        </a>
+        <a class="release-card" href="#" data-reveal>
+          <div class="cover"><img src="img/0-1.png" alt="配图"></div>
+          <div class="body">
+            <h3>《××行动计划》全文</h3>
+            <p class="summary">摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容摘要内容</p>
+            <time class="meta">××××年××月××日</time>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 嘉宾观点 ========== -->
+  <section class="section" id="guandian">
+    <div class="wrap">
+      <img src="img/4.png" data-reveal alt="嘉宾观点" style="width: 100%; max-width: 500px; display: block; margin: 0 auto; margin-top: -30px; margin-bottom: 30px;">
+      <div class="views">
+        <a class="view" href="#" data-reveal>
+          <img src="img/0-2.png" alt="嘉宾照片">
+          <h3>嘉宾姓名</h3>
+          <p class="job">单位与职务</p>
+          <blockquote>嘉宾观点占位</blockquote>
+        </a>
+        <a class="view" href="#" data-reveal>
+          <img src="img/0-2.png" alt="嘉宾照片">
+          <h3>嘉宾姓名</h3>
+          <p class="job">单位与职务</p>
+          <blockquote>嘉宾观点占位</blockquote>
+        </a>
+        <a class="view" href="#" data-reveal>
+          <img src="img/0-2.png" alt="嘉宾照片">
+          <h3>嘉宾姓名</h3>
+          <p class="job">单位与职务</p>
+          <blockquote>嘉宾观点占位</blockquote>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 影像纪实 ========== -->
+  <section class="section dark" id="yingxiang">
+    <div class="wrap">
+      <img src="img/5.png" data-reveal alt="影像纪实" style="width: 100%; max-width: 500px; display: block; margin: 0 auto; margin-top: -30px; margin-bottom: 30px;">
+      <!-- 弧形轮播：增减一个 flow-item 即可（建议至少 5 个） -->
+      <div class="flow" data-reveal>
+        <div class="flow-stage">
+          <a class="flow-item" href="#">
+            <img src="img/0-1.png" alt="视频封面">
+            <p>视频 | xxxxxxxxxxxxxxxxxxxxxxxxxx</p>
+          </a>
+          <a class="flow-item" href="#">
+            <img src="img/0-1.png" alt="图集封面">
+            <p>图集 | xxxxxxxxxxxxxxxxxxxxx</p>
+          </a>
+          <a class="flow-item" href="#">
+            <img src="img/0-1.png" alt="视频封面">
+            <p>视频 | xxxxxxxxxxxxxxxxxxxxxxxxx</p>
+          </a>
+          <a class="flow-item" href="#">
+            <img src="img/0-1.png" alt="图集封面">
+            <p>图集 | xxxxxxxxxxxxxxxxxxxxxxx</p>
+          </a>
+          <a class="flow-item" href="#">
+            <img src="img/0-1.png" alt="视频封面">
+            <p>视频 | xxxxxxxxxxxxxxxxxxxxxx</p>
+          </a>
+        </div>
+        <button type="button" class="arrow prev" aria-label="上一张"></button>
+        <button type="button" class="arrow next" aria-label="下一张"></button>
+        <div class="dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 合作成果 ========== -->
+  <section class="section" id="chengguo">
+    <div class="wrap">
+      <img src="img/6.png" data-reveal alt="合作成果" style="width: 100%; max-width: 500px; display: block; margin: 0 auto; margin-top: -30px; margin-bottom: 30px;">
+      <div class="results">
+        <a class="result gold" href="#" data-reveal="flip">
+          <span class="label">yyyy-mm-dd</span>
+          <h3>××大会集中签约一批合作项目</h3>
+          <span class="more">查看详情 <i>→</i></span>
+        </a>
+        <a class="result teal" href="#" data-reveal="flip">
+          <span class="label">yyyy-mm-dd</span>
+          <h3>《××倡议》正式发布</h3>
+          <span class="more">查看详情 <i>→</i></span>
+        </a>
+        <a class="result coral" href="#" data-reveal="flip">
+          <span class="label">yyyy-mm-dd</span>
+          <h3>××合作平台揭牌启动</h3>
+          <span class="more">查看详情 <i>→</i></span>
+        </a>
+        <a class="result blue" href="#" data-reveal="flip">
+          <span class="label">yyyy-mm-dd</span>
+          <h3>××领域研究报告发布</h3>
+          <span class="more">查看详情 <i>→</i></span>
+        </a>
+        <a class="result gold" href="#" data-reveal="flip">
+          <span class="label">yyyy-mm-dd</span>
+          <h3>××大会集中签约一批合作项目</h3>
+          <span class="more">查看详情 <i>→</i></span>
+        </a>
+        <a class="result teal" href="#" data-reveal="flip">
+          <span class="label">yyyy-mm-dd</span>
+          <h3>《××倡议》正式发布</h3>
+          <span class="more">查看详情 <i>→</i></span>
+        </a>
+        <a class="result coral" href="#" data-reveal="flip">
+          <span class="label">yyyy-mm-dd</span>
+          <h3>××合作平台揭牌启动</h3>
+          <span class="more">查看详情 <i>→</i></span>
+        </a>
+        <a class="result blue" href="#" data-reveal="flip">
+          <span class="label">yyyy-mm-dd</span>
+          <h3>××领域研究报告发布</h3>
+          <span class="more">查看详情 <i>→</i></span>
+        </a>
+        <a class="result gold" href="#" data-reveal="flip">
+          <span class="label">yyyy-mm-dd</span>
+          <h3>××大会集中签约一批合作项目</h3>
+          <span class="more">查看详情 <i>→</i></span>
+        </a>
+        <a class="result teal" href="#" data-reveal="flip">
+          <span class="label">yyyy-mm-dd</span>
+          <h3>《××倡议》正式发布</h3>
+          <span class="more">查看详情 <i>→</i></span>
+        </a>
+        <a class="result coral" href="#" data-reveal="flip">
+          <span class="label">yyyy-mm-dd</span>
+          <h3>××合作平台揭牌启动</h3>
+          <span class="more">查看详情 <i>→</i></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 媒体聚焦：放大镜六宫格 ========== -->
+  <section class="section tint" id="meiti">
+    <div class="wrap">
+      <img src="img/7.png" data-reveal alt="媒体聚焦" style="width: 100%; max-width: 500px; display: block; margin: 0 auto; margin-top: -30px; margin-bottom: 30px;">
+    </div>
+    <div class="lens">
+      <a class="lens-cell" href="#" data-reveal>
+        <figure>
+          <img src="img/0-1.png" alt="××大会在皖开幕">
+          <figcaption>××大会在皖开幕</figcaption>
+        </figure>
+      </a>
+      <a class="lens-cell" href="#" data-reveal>
+        <figure>
+          <img src="img/0-1.png" alt="安徽搭建××交流合作平台">
+          <figcaption>安徽搭建××交流合作平台</figcaption>
+        </figure>
+      </a>
+      <a class="lens-cell" href="#" data-reveal>
+        <figure>
+          <img src="img/0-1.png" alt="××大会释放哪些信号">
+          <figcaption>××大会释放哪些信号</figcaption>
+        </figure>
+      </a>
+      <a class="lens-cell" href="#" data-reveal>
+        <figure>
+          <img src="img/0-1.png" alt="嘉宾热议××议题">
+          <figcaption>嘉宾热议××议题</figcaption>
+        </figure>
+      </a>
+      <a class="lens-cell" href="#" data-reveal>
+        <figure>
+          <img src="img/0-1.png" alt="××大会成果观察">
+          <figcaption>××大会成果观察</figcaption>
+        </figure>
+      </a>
+      <a class="lens-cell" href="#" data-reveal>
+        <figure>
+          <img src="img/0-1.png" alt="记者直击大会现场">
+          <figcaption>记者直击大会现场</figcaption>
+        </figure>
+      </a>
+    </div>
+    <img class="media-banner" src="img/banner.png" alt="" data-reveal>
+  </section>
+
+</main>
+
+<!-- ========== 页脚 ========== -->
+<footer class="footer">
+  <p><b>主办单位：</b>中国新闻社安徽分社</p>
+  <p><b>地址：</b>安徽省合肥经济技术开发区芙蓉路5211号中能大厦办501室（邮编：230001）</p>
+  <p><b>联系电话：</b>(0551) 628246677  (0551) 62814972</p>
+  <p><b>邮箱：</b>anhui@chinanews.com.cn</p>
+</footer>
+
+<!-- 返回顶部按钮（向下滚动后出现） -->
+<a class="to-top" href="#top" aria-label="返回顶部">↑</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
