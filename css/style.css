@@ -8,6 +8,7 @@
   --tint:  #eef6fd;  /* 浅蓝底 */
   --text:  #1f2a3a;
   --gray:  #6b7890;
+  --page: 1920px;
 }
 
 /* ---------- 基础 ---------- */
@@ -230,7 +231,7 @@ section[id], div[id] { scroll-margin-top: 76px; }  /* 62px 导航 + 14px 间距 
 }
 
 /* ---------- 影像纪实：弧形轮播 ---------- */
-.dark { background: linear-gradient(135deg, #0a2850, #15508f); color: #fff; }
+.dark { background: url("../img/bg.jpg") no-repeat center top / cover;}
 .dark .title { color: #fff; }
 .dark .meta { color: #b9d2f0; }
 .flow { position: relative; }
@@ -285,7 +286,7 @@ section[id], div[id] { scroll-margin-top: 76px; }  /* 62px 导航 + 14px 间距 
 .lens.zooming .lens-cell.active figure { opacity: 1; filter: none; box-shadow: 0 0 0 2px #fff, 0 16px 44px rgba(0, 0, 0, .6); }
 .lens-cell.active figcaption { opacity: 1; transform: translateY(0); }
 /* 底部装饰图：垫在六宫格下层。想让它向上压得更多或更少，改 margin-top */
-.media-banner { position: relative; z-index: 0; width: 100%; margin-top: -150px; margin-bottom: -60px; pointer-events: none; }
+.media-banner { position: relative; z-index: 0; width: 100%; margin-top: 100px; margin-bottom: -60px; pointer-events: none; }
 
 /* ---------- 滚动浮现（脚本添加，不支持脚本时内容照常显示） ---------- */
 .reveal-wait { opacity: 0 !important; transition: none !important; }
